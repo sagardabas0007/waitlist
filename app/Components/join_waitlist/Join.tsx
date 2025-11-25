@@ -39,7 +39,7 @@ const Join = memo(() => {
           <br /> APIs, everything
         </div>
         <div className="py-5">
-          <Button className="bg-linear-to-r from-white to-[#8A0303] rounded-2xl px-8">
+          <Button className="bg-linear-to-r from-white to-[#8A0303] text-black rounded-2xl px-8">
             Join waitlist
           </Button>
         </div>
