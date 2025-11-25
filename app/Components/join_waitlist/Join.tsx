@@ -5,26 +5,31 @@ const join = () => {
   return (
     <div>
       {/* this is for windows view */}
-      <div className="hidden sm:block">
-        <div className="font-(family-name:--font-martian-mono) text-3xl font-semibold text-white my-5">
-          Instant Onchain <br /> Creation Engine
+      <div className="hidden sm:block ">
+        <div className="font-(family-name:--font-martian-mono) text-xl md:text-xl lg:text-3xl font-semibold text-white mb-6 leading-tight">
+          Instant Onchain
+          <br />
+          Creation Engine
         </div>
-        <div className="font-(family-name:--font-martian-mono) text-sm font-extralight text-white">
+        <div className="font-(family-name:--font-martian-mono) text-sm md:text-sm lg:text-base   font-light text-white mb-8 leading-relaxed">
           Turn simple prompts into fully
-          <br /> deployed onchain products on
-          <br /> Avalanche - contracts, frontends,
-          <br /> APIs, everything
+          <br />
+          deployed onchain products on
+          <br />
+          Avalanche - contracts, frontends,
+          <br />
+          APIs, everything
         </div>
-        <div className="mt-5">
-          <Button className="bg-linear-to-r from-white to-[#8A0303] rounded-2xl px-8">
-            Join waitlist
+        <div>
+          <Button className="bg-linear-to-r from-white to-[#8A0303] text-black font-semibold rounded-full px-10 py-6 text-base hover:opacity-90 transition-opacity">
+            Join the Waitlist
           </Button>
         </div>
       </div>
 
       {/* this is for mobile view */}
       <div className="sm:hidden flex flex-col justify-center items-center">
-        <div className="font-(family-name:--font-martian-mono) text-3xl font-semibold text-white my-5">
+        <div className="font-(family-name:--font-martian-mono) text-3xl font-semibold text-white">
           Instant Onchain <br /> Creation Engine
         </div>
         <div className="font-(family-name:--font-martian-mono) text-sm font-extralight text-white">
@@ -33,7 +38,7 @@ const join = () => {
           <br /> Avalanche - contracts, frontends,
           <br /> APIs, everything
         </div>
-        <div className="mt-10">
+        <div className="py-5">
           <Button className="bg-linear-to-r from-white to-[#8A0303] rounded-2xl px-8">
             Join waitlist
           </Button>
